@@ -1,12 +1,14 @@
 # List of common issues:
 
 
-Problem:
+***
+
+## Problem:
 
 Windows: When attempting to run gtburst (or any X11 window dependant application) "Cannot connect to Display: " error appears
 
 
-Solution:
+## Solution:
 
 For some reason on Windows OS machines X11 forwarding doesn't work properly through the Vagrant SSH client. Therefore, the student needs to use puTTY as their primary ssh client if they wish to utilize gui tools/features.
 
@@ -22,12 +24,14 @@ For some reason on Windows OS machines X11 forwarding doesn't work properly thro
 X11 window forwarding should now be working.
 
 
-Problem:
+***
+
+## Problem:
 
 When attempting to 'Vagrant Up' machine gets into a connection refused/retry loop or other generic connection failed error.
 
 
-Solution:
+## Solution:
 
 Most of the time this is due to Virtualbox not initializing the virtual network adapter for the virtual machine. This can be fixed by manually connecting the adapter.
 
@@ -51,11 +55,13 @@ Username: vagrant
 Password: vagrant
 
 
-Problem:
+***
+
+## Problem:
 
 The shared directory doesn't appear populated in the VM
 
 
-Solution:
+## Solution:
 
 Most likely the vm was launched in a different directory from the ssvm directory. Launching from */ssvm should solve the problem.
